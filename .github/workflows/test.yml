@@ -32,7 +32,7 @@ jobs:
 
       - uses: Extra-Chill/homeboy-action@v2
         with:
-          commands: test
+          commands: review test
           php-version: ${{ matrix.php-version }}
           node-version: '24'
           autofix: 'false'
